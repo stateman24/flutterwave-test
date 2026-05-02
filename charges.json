@@ -1,0 +1,52 @@
+[
+  {
+    "id": "chg_wGXOYpG5bu",
+    "amount": 0,
+    "currency": "USD",
+    "status": "succeeded",
+    "customerId": "cus_62FipufpAR",
+    "paymentMethodId": "pmd_RdpKva4k9m",
+    "reference": "charge-1768822930241-716ncr",
+    "createdAt": "2026-01-19T11:42:16.869Z"
+  },
+  {
+    "id": "chg_oWQlpJDmd6",
+    "amount": 0,
+    "currency": "USD",
+    "status": "succeeded",
+    "customerId": "cus_62FipufpAR",
+    "paymentMethodId": "pmd_RdpKva4k9m",
+    "reference": "charge-1769174084267-v938up",
+    "createdAt": "2026-01-23T13:14:50.749Z"
+  },
+  {
+    "id": "chg_yUAins7vhr",
+    "amount": 0,
+    "currency": "USD",
+    "status": "succeeded",
+    "customerId": "cus_62FipufpAR",
+    "paymentMethodId": "pmd_RdpKva4k9m",
+    "reference": "charge-1769174168463-opw7ckb",
+    "createdAt": "2026-01-23T13:16:09.626Z"
+  },
+  {
+    "id": "chg_wjbSBLEsYv",
+    "amount": 0,
+    "currency": "USD",
+    "status": "succeeded",
+    "customerId": "cus_62FipufpAR",
+    "paymentMethodId": "pmd_RdpKva4k9m",
+    "reference": "charge-1769237315232-c6psd",
+    "createdAt": "2026-01-24T06:48:36.443Z"
+  },
+  {
+    "id": "chg_aSUHRWd3mX",
+    "amount": 0,
+    "currency": "USD",
+    "status": "succeeded",
+    "customerId": "cus_GvgEjrv7m4",
+    "paymentMethodId": "pmd_nnoDAzMACO",
+    "reference": "charge-1775080659304-5wm84h",
+    "createdAt": "2026-04-01T21:57:41.616Z"
+  }
+]

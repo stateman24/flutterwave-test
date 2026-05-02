@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pmd_RdpKva4k9m",
+    "customerId": "cus_62FipufpAR",
+    "last4digits": "2950",
+    "first6digits": "553188",
+    "cardNetwork": "MASTERCARD",
+    "createdAt": "2026-01-19T11:10:12.532Z"
+  },
+  {
+    "id": "pmd_D7eu0drC4c",
+    "customerId": "cus_d9QlpBbk6V",
+    "last4digits": "2950",
+    "first6digits": "553188",
+    "cardNetwork": "MASTERCARD",
+    "createdAt": "2026-01-19T11:32:09.094Z"
+  },
+  {
+    "id": "pmd_nnoDAzMACO",
+    "customerId": "cus_GvgEjrv7m4",
+    "last4digits": "2950",
+    "first6digits": "553188",
+    "cardNetwork": "MASTERCARD",
+    "createdAt": "2026-04-01T21:51:42.311Z"
+  }
+]
